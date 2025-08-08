@@ -1,0 +1,11 @@
+export { authRouter } from './auth';
+export { patientRouter } from './patient';
+export { medgemmaRouter } from './medgemma';
+export { prescriptionRouter } from './prescription';
+export { exerciseRouter } from './exercise';
+export { vitalsRouter } from './vitals';
+export { redflagRouter } from './redflag';
+export { educationRouter } from './education';
+export { fhirRouter } from './fhir';
+export { uploadRouter } from './upload';
+export { assessmentRouter } from './assessment';
